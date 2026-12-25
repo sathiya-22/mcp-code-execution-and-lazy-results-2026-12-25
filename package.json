@@ -1,0 +1,16 @@
+{
+  "name": "mcp-lazy-exec",
+  "version": "1.0.0",
+  "description": "Model Context Protocol code execution bridge with lazy result loading and deferred output streams",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "node --test dist/test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
